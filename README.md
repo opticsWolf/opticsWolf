@@ -1,9 +1,9 @@
 ### Hi, I'm opticsWolf
 
-I'm an engineer working in optics, mostly drawn to the simulation side of things,
-and I've always liked programming. With the advent of AI, I'm picking it up again,
-this time to build the tools I actually need instead of working around the ones
-I have.
+I'm an engineer working in optics, and I've always liked programming. With the
+advent of AI, I'm picking it up again, this time to build the tools I actually
+enjoy using myself. While thin film simulation is my main domain, my curiosity
+spills over into desktop frameworks, terminals, and local knowledge tooling.
 
 That usually means a Rust core for the heavy lifting, Python on top, and PySide6
 when it needs a window. There's a running theme of textile crafts in the project
@@ -14,11 +14,11 @@ If any of this turns out to be useful to you too, that makes me happy. Feedback,
 issues and ideas are always welcome, and I'm open to collaborating, so feel free
 to open an issue or start a discussion on any of the repos.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
-
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat&logo=rust&logoColor=black)
+![Python](https://img.shields.io/badge/Python-2C5282?style=flat&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-2E7D32?style=flat&logo=qt&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-4A5568?style=flat&logo=onnx&logoColor=white)
+---
 #### Flagship projects
 - **[Navette](https://github.com/opticsWolf/Navette)**: scattering-matrix engine for simulating light in layered media
 - **[Lace](https://github.com/opticsWolf/Lace)**: docking and theming framework for PySide6 ([website](https://opticswolf.github.io/Lace/))
