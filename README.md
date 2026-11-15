@@ -37,4 +37,4 @@ to open an issue or start a discussion on any of the repos.
 - [Macrame](https://github.com/opticsWolf/Macrame): embedded graph ledger with history and hybrid search
 - [embroider](https://github.com/opticsWolf/embroider): embedding and rerank vectors over ONNX Runtime
 - [bobine](https://github.com/opticsWolf/bobine): PDF / Office → Markdown, pure Rust with Python bindings
-- [ikat](https://github.com/opticsWolf/ikat): Markdown → LaTeX / PDF pipeline
+- [ikat](https://github.com/opticsWolf/ikat): LaTeX-backed Markdown-to-PDF builder
