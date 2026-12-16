@@ -1,18 +1,8 @@
-### Hi, I'm opticsWolf
+Engineer working in optics field by day, lifelong programming enthusiast. AI got me back into building, this time focused on tools I actually enjoy using. My main focus is thin-film simulation, with side quests into desktop frameworks, terminals, and local knowledge tooling.
 
-I'm an engineer working in optics, and I've always liked programming. With the
-advent of AI, I'm picking it up again, this time to build the tools I actually
-enjoy using myself. While thin film simulation is my main domain, my curiosity
-spills over into desktop frameworks, terminals, and local knowledge tooling.
+Most projects pair a Rust core with Python on top, plus PySide6 when they need a window. Everything is named after textile crafts; it’s more fun than generic names and saves me from overthinking it.
 
-That usually means a Rust core for the heavy lifting, Python on top, and PySide6
-when it needs a window. There's a running theme of textile crafts in the project
-names; it beats calling everything something generic, and it saves me from having
-to invent clever names from scratch.
-
-If any of this turns out to be useful to you too, that makes me happy. Feedback,
-issues and ideas are always welcome, and I'm open to collaborating, so feel free
-to open an issue or start a discussion on any of the repos.
+Always glad if any of this is useful to someone else. Open to feedback, ideas, and collaboration. Just drop an issue or start a discussion on any repo.
 
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat&logo=rust&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-2C5282?style=flat&logo=python&logoColor=white)
