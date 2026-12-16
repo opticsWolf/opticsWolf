@@ -1,6 +1,6 @@
 Engineer working in optics field by day, lifelong programming enthusiast. AI got me back into building, this time focused on tools I actually enjoy using. My main focus is thin-film simulation, with side quests into desktop frameworks, terminals, and local knowledge tooling.
 
-Most projects pair a Rust core with Python on top, plus PySide6 when they need a window. Everything is named after textile crafts; it’s more fun than generic names and saves me from overthinking it.
+Most projects pair a Rust core with Python on top, plus PySide6 when they need a window. Almost everything is named after textile crafts; it’s more fun than generic names and saves me from overthinking it.
 
 Always glad if any of this is useful to someone else. Open to feedback, ideas, and collaboration. Just drop an issue or start a discussion on any repo.
 
@@ -25,6 +25,6 @@ Always glad if any of this is useful to someone else. Open to feedback, ideas, a
 
 **Knowledge & documents**
 - [Macrame](https://github.com/opticsWolf/Macrame): embedded graph ledger with history and hybrid search · [website](https://opticswolf.github.io/Macrame/)
-- [embroider](https://github.com/opticsWolf/embroider): embedding and rerank vectors over ONNX Runtime · [website](https://opticswolf.github.io/embroider/)
-- [bobine](https://github.com/opticsWolf/bobine): PDF / Office → Markdown, pure Rust with Python bindings · [website](https://opticswolf.github.io/bobine/)
+- [embroider](https://github.com/opticsWolf/embroider): embeddings and reranking over ONNX Runtime · [website](https://opticswolf.github.io/embroider/)
+- [bobine](https://github.com/opticsWolf/bobine): PDF & Office to Markdown in pure Rust with Python bindings · [website](https://opticswolf.github.io/bobine/)
 - [ikat](https://github.com/opticsWolf/ikat): LaTeX-backed Markdown-to-PDF builder · [website](https://opticswolf.github.io/ikat/)
